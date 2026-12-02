@@ -1,2 +1,2 @@
-# Entrega_Final_1
+# Entrega_Final_19_Geomecánicos
 Simulador desafío para geomecánicos
